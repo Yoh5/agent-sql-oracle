@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 170" width="490" height="170" role="img" aria-label="agent-sql-oracle">
+  <title>agent-sql-oracle</title>
+  <circle cx="85" cy="85" r="78" fill="none" stroke="#9f1d20" stroke-width="5"/>
+  <circle cx="85" cy="85" r="68" fill="none" stroke="#1f2328" stroke-width="2" stroke-dasharray="2 7" stroke-linecap="round"/>
+  <g transform="translate(32.2 26.9) scale(0.66)"><ellipse cx="72" cy="36" rx="52" ry="16" fill="none" stroke="#1f2328" stroke-width="8"/>
+  <path d="M20 36 V128 a52 16 0 0 0 104 0 V36" fill="none" stroke="#1f2328" stroke-width="8"/>
+  <path d="M20 82 a52 16 0 0 0 104 0" fill="none" stroke="#1f2328" stroke-width="8"/>
+  <path d="M120 96 l28 10 v20 c0 18 -12 28 -28 34 c-16 -6 -28 -16 -28 -34 v-20 z" fill="#9f1d20"/>
+  <path d="M108 128 l9 9 l16 -18" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="196.0" y="94.0" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="58" font-weight="800" fill="#1f2328" textLength="269.5" lengthAdjust="spacingAndGlyphs">agent-sql</text>
+  <text x="198.0" y="134.0" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-weight="400" fill="#9f1d20" font-style="italic" textLength="83.3" lengthAdjust="spacingAndGlyphs">Oracle</text>
+</svg>

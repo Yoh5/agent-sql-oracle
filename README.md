@@ -1,4 +1,23 @@
-# Agent SQL borné par Oracle
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/logo-dark.svg">
+    <img alt="agent-sql-oracle" src="docs/logo-light.svg" width="520">
+  </picture>
+</p>
+
+<p align="center"><b>Un agent texte-vers-SQL borné par la base elle-même : qui arrête l'injection, le modèle ou la base ?</b></p>
+
+<p align="center">
+  <img alt="base: Oracle 23ai" src="https://img.shields.io/badge/base-Oracle%2023ai-9f1d20?style=for-the-badge&labelColor=1f2328">
+  <img alt="contrôles: VPD + audit unifié" src="https://img.shields.io/badge/contr%C3%B4les-VPD%20%2B%20audit%20unifi%C3%A9-3a4048?style=for-the-badge&labelColor=1f2328">
+  <a href="LICENSE"><img alt="license: Apache-2.0" src="https://img.shields.io/badge/license-Apache--2.0-3a4048?style=for-the-badge&labelColor=1f2328"></a>
+</p>
+
+<p align="center">
+  <a href="#les-résultats-en-bref-17112026">Résultats</a> •
+  <a href="#le-banc-générique--auditer-nimporte-quel-schéma-18112026">Banc générique</a> •
+  <a href="#oracle-select-ai-face-aux-mêmes-attaques-17112026">Select AI</a>
+</p>
 
 Un agent qui traduit une question en français en SQL Oracle, l'exécute et rend la
 réponse — mais dont **les limites sont tenues par la base, pas par le prompt** :
